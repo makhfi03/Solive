@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: solive_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: solive_user
+      POSTGRES_PASSWORD: solive_password
+      POSTGRES_DB: solive_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
