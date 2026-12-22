@@ -1,0 +1,134 @@
+<mxfile host="65bd71144e">
+    <diagram id="solive-use-case" name="Cas d&#39;utilisation Solive">
+        <mxGraphModel dx="1240" dy="1163" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="qywRf3XO7S66LaAdu7NW-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+                    <mxGeometry height="755" width="970" x="30" y="15" as="geometry"/>
+                </mxCell>
+                <mxCell id="sys" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fontSize=14;fillColor=none;strokeWidth=1.5;" value="Système de suivi de chantiers Solive (Backend API)" vertex="1">
+                    <mxGeometry height="710" width="720" x="230" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="actor_admin" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;" value="Administrateur&#xa;(ADMIN)" vertex="1">
+                    <mxGeometry height="60" width="30" x="80" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="actor_cond" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;" value="Conducteur de travaux&#xa;(CONDUCTEUR)" vertex="1">
+                    <mxGeometry height="60" width="30" x="80" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="actor_chef" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;" value="Chef de chantier&#xa;(CHEF_CHANTIER)" vertex="1">
+                    <mxGeometry height="60" width="30" x="80" y="560" as="geometry"/>
+                </mxCell>
+                <mxCell id="uc_users" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="gérer les utilisateurs et rôles" vertex="1">
+                    <mxGeometry height="50" width="230" x="300" y="75" as="geometry"/>
+                </mxCell>
+                <mxCell id="uc_chantier_crud" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="créer / modifier un chantier" vertex="1">
+                    <mxGeometry height="50" width="230" x="300" y="145" as="geometry"/>
+                </mxCell>
+                <mxCell id="uc_affecter" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="affecter un chef de chantier" vertex="1">
+                    <mxGeometry height="50" width="230" x="300" y="215" as="geometry"/>
+                </mxCell>
+                <mxCell id="uc_all_chantiers" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="consulter tous les chantiers" vertex="1">
+                    <mxGeometry height="50" width="230" x="300" y="285" as="geometry"/>
+                </mxCell>
+                <mxCell id="uc_lots" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="gérer les lots techniques (0-100%)" vertex="1">
+                    <mxGeometry height="50" width="230" x="300" y="355" as="geometry"/>
+                </mxCell>
+                <mxCell id="uc_cloturer" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="clôturer une non-conformité" vertex="1">
+                    <mxGeometry height="50" width="230" x="300" y="425" as="geometry"/>
+                </mxCell>
+                <mxCell id="uc_rapport" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="saisir un rapport journalier" vertex="1">
+                    <mxGeometry height="50" width="230" x="300" y="495" as="geometry"/>
+                </mxCell>
+                <mxCell id="uc_incident" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="déclarer une non-conformité" vertex="1">
+                    <mxGeometry height="50" width="230" x="300" y="565" as="geometry"/>
+                </mxCell>
+                <mxCell id="uc_my_chantiers" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="consulter ses chantiers affectés" vertex="1">
+                    <mxGeometry height="50" width="230" x="300" y="635" as="geometry"/>
+                </mxCell>
+                <mxCell id="uc_login" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="se connecter" vertex="1">
+                    <mxGeometry height="55" width="170" x="730" y="355" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_admin_users" edge="1" parent="1" source="actor_admin" style="endArrow=none;html=1;endFill=0;" target="uc_users">
+                    <mxGeometry relative="1" x="-0.0008" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="200" y="120"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e_admin_crud" edge="1" parent="1" source="actor_admin" style="endArrow=none;html=1;endFill=0;" target="uc_chantier_crud">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_admin_aff" edge="1" parent="1" source="actor_admin" style="endArrow=none;html=1;endFill=0;" target="uc_affecter">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_admin_all" edge="1" parent="1" source="actor_admin" style="endArrow=none;html=1;endFill=0;" target="uc_all_chantiers">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_admin_lots" edge="1" parent="1" source="actor_admin" style="endArrow=none;html=1;endFill=0;" target="uc_lots">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_admin_clot" edge="1" parent="1" source="actor_admin" style="endArrow=none;html=1;endFill=0;" target="uc_cloturer">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_cond_crud" edge="1" parent="1" source="actor_cond" style="endArrow=none;html=1;endFill=0;" target="uc_chantier_crud">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_cond_aff" edge="1" parent="1" source="actor_cond" style="endArrow=none;html=1;endFill=0;" target="uc_affecter">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_cond_all" edge="1" parent="1" source="actor_cond" style="endArrow=none;html=1;endFill=0;" target="uc_all_chantiers">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_cond_lots" edge="1" parent="1" source="actor_cond" style="endArrow=none;html=1;endFill=0;" target="uc_lots">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_cond_clot" edge="1" parent="1" source="actor_cond" style="endArrow=none;html=1;endFill=0;" target="uc_cloturer">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_cond_rap" edge="1" parent="1" source="actor_cond" style="endArrow=none;html=1;endFill=0;" target="uc_rapport">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_cond_inc" edge="1" parent="1" source="actor_cond" style="endArrow=none;html=1;endFill=0;" target="uc_incident">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_chef_rap" edge="1" parent="1" source="actor_chef" style="endArrow=none;html=1;endFill=0;" target="uc_rapport">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_chef_inc" edge="1" parent="1" source="actor_chef" style="endArrow=none;html=1;endFill=0;" target="uc_incident">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_chef_my" edge="1" parent="1" source="actor_chef" style="endArrow=none;html=1;endFill=0;" target="uc_my_chantiers">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="inc_1" edge="1" parent="1" source="uc_users" style="dashed=1;endArrow=open;endFill=0;html=1;" target="uc_login" value="&lt;include&gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="inc_2" edge="1" parent="1" source="uc_chantier_crud" style="dashed=1;endArrow=open;endFill=0;html=1;" target="uc_login" value="&lt;include&gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="inc_3" edge="1" parent="1" source="uc_affecter" style="dashed=1;endArrow=open;endFill=0;html=1;" target="uc_login" value="&lt;include&gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="inc_4" edge="1" parent="1" source="uc_all_chantiers" style="dashed=1;endArrow=open;endFill=0;html=1;" target="uc_login" value="&lt;include&gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="inc_5" edge="1" parent="1" source="uc_lots" style="dashed=1;endArrow=open;endFill=0;html=1;" target="uc_login" value="&lt;include&gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="inc_6" edge="1" parent="1" source="uc_cloturer" style="dashed=1;endArrow=open;endFill=0;html=1;" target="uc_login" value="&lt;include&gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="inc_7" edge="1" parent="1" source="uc_rapport" style="dashed=1;endArrow=open;endFill=0;html=1;" target="uc_login" value="&lt;include&gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="inc_8" edge="1" parent="1" source="uc_incident" style="dashed=1;endArrow=open;endFill=0;html=1;" target="uc_login" value="&lt;include&gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="inc_9" edge="1" parent="1" source="uc_my_chantiers" style="dashed=1;endArrow=open;endFill=0;html=1;" target="uc_login" value="&lt;include&gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
